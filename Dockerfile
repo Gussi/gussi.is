@@ -2,7 +2,7 @@
 # Dependabot bumps both (see .github/dependabot.yml).
 
 # Build stage: Node + Rust/wasm-pack for the static site
-FROM node:24.22.3-bookworm@sha256:9d266751ca3d7fdbe651c878ffd5ad0a42fed49a18c283509267c97f025b7496 AS build
+FROM node:24.24.0-bookworm@sha256:2eff7bfe375e165896a9398f15ec98647a1882909c9fb31fca16dd3e1dfe3624 AS build
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends curl ca-certificates build-essential \
